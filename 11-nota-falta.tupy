@@ -1,0 +1,20 @@
+enquanto verdadeiro:
+    inteiro faltas
+    real notaFinal
+    
+    ler (faltas, notaFinal)
+    
+    se faltas < 0:
+        escrever("Valor Inválido")
+    
+    senão se faltas>15:
+        escrever("Reprovado por Faltas")
+        parar
+        
+    senão se notaFinal >=50.0:
+        escrever("Aprovado")
+        parar
+        
+    senão:
+        escrever("Reprovado por Nota")
+        parar

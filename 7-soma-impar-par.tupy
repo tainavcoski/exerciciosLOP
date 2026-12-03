@@ -1,0 +1,11 @@
+inteiro a
+inteiro b
+
+ler(a)
+
+se a mod 2 = 0:
+    b <- a+5
+    escrever("o número é par e somado a 5 é igual a : " , b)
+senão:
+    b <- a+8
+    escrever("o número é ímpar e somado a 8 é igual a : " , b)

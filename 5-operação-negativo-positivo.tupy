@@ -1,0 +1,12 @@
+inteiro a
+inteiro b
+
+ler(a)
+
+se a <0:
+    b <- a * 3
+    escrever(" O número é negativo e seu triplo é igual a :", b)
+senão:
+    b <- a * 2
+    escrever("O número é positivo e seu dobro é igual a :", b)
+   

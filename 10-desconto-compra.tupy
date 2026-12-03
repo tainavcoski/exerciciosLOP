@@ -1,0 +1,11 @@
+real compra
+real desconto
+
+ler(compra)
+
+se compra > 100.0:
+    desconto <- compra - compra *0.10
+    escrever("O valor da compra com desconto de 10% é igual a: R$ ", desconto)
+senão:
+    desconto <- compra - compra *0.05
+    escrever("O valor da compra com desconto de 5% é igual a: R$ ", desconto)

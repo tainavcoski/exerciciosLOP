@@ -1,0 +1,13 @@
+logico a
+logico b
+
+a <- verdadeiro
+b <- falso
+
+se a =verdadeiro e b = verdadeiro:
+    escrever("ambos os valores são verdadeiros")
+senão se a = falso e b = falso:
+    escrever("ambos os valores são falsos")
+senão:
+    escrever("um valor é falso e o outro verdadeiro")
+
